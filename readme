@@ -1,0 +1,46 @@
+# PDF Annotator Backend
+
+Node.js Express API for PDF upload, user authentication, and highlight management.
+
+## Features
+- JWT authentication
+- PDF file upload and storage
+- Highlight CRUD operations
+- MongoDB integration
+
+## Installation & Setup
+
+1. **Clone the repository:**
+git clone https://github.com/vimal2645/pdf-annotator-backend.git
+cd pdf-annotator-backend
+
+**Install dependencies:**
+npm install
+
+**Create .env file:**
+PORT=5000
+MONGODB_URI=mongodb://localhost:27017/pdf-annotator
+JWT_SECRET=your_super_secret_jwt_key_here
+NODE_ENV=development
+
+**Start MongoDB:**
+mongod
+
+**Start the server:**
+npm run dev
+
+
+**Test the server:**
+http://localhost:5000/health
+
+
+## Requirements
+- Node.js (v14+)
+- MongoDB
+
+## Dependencies
+- Express 4.18.2
+- Mongoose 7.5.0
+- JWT, bcryptjs, multer, uuid, cors
+
+Server runs on port 5000 and serves the frontend at port 3000.
